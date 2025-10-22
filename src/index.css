@@ -1,0 +1,25 @@
+body{
+    background-color: #222831;
+    color: white;
+    display: flex;
+    justify-content: center;
+}
+
+.container{ 
+    transition: all;
+    transition-duration: 2s;
+    transition-timing-function: ease;
+}
+
+.toggle-box {
+  /* Starting State */
+  opacity: 0;
+
+  /* Crucial for smoothness: only transition opacity */
+  transition: opacity 0.5s ease-in-out;
+}
+
+.toggle-box.visible {
+  /* Ending State */
+  opacity: 1;
+}
